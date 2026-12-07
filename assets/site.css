@@ -1,0 +1,33 @@
+@font-face { font-family: 'Lilita One'; src: url(lilita-one.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Fredoka'; src: url(fredoka.woff2) format('woff2'); font-weight: 300 700; font-display: swap; }
+:root { --navy: #1D2559; --sky1: #7FD4FF; --sky2: #3D6FE6; --yellow: #FFC21F; --paper: #FFFBF2; }
+* { box-sizing: border-box; }
+html { background: var(--sky2); }
+body { margin: 0; min-height: 100vh; font-family: 'Fredoka', system-ui, sans-serif; color: var(--navy); line-height: 1.6;
+  background: linear-gradient(180deg, var(--sky1) 0%, var(--sky2) 100%) fixed; }
+a { color: #2A55C9; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 28px 18px 48px; }
+header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+header.top a { color: #fff; text-decoration: none; font-family: 'Lilita One', sans-serif; font-size: 22px; letter-spacing: .02em;
+  -webkit-text-stroke: 3px var(--navy); paint-order: stroke fill; }
+h1, h2 { font-family: 'Lilita One', 'Fredoka', sans-serif; font-weight: 400; letter-spacing: .01em; line-height: 1.1; }
+.hero h1 { color: #fff; font-size: clamp(40px, 9vw, 64px); margin: 0; -webkit-text-stroke: 5px var(--navy); paint-order: stroke fill; text-shadow: 0 5px 0 var(--navy); }
+.hero p { font-size: 19px; font-weight: 600; margin: 10px 0 0; }
+.card { background: var(--paper); border: 4px solid var(--navy); border-radius: 22px; padding: 24px; margin-top: 22px; box-shadow: 0 6px 0 rgba(29,37,89,.35); }
+.card h1 { font-size: 34px; margin: 0 0 4px; }
+.card h2 { font-size: 22px; margin: 26px 0 6px; }
+.card h2:first-child { margin-top: 0; }
+.muted { color: #4A5488; font-size: 15px; }
+.game { display: flex; gap: 18px; align-items: center; text-decoration: none; color: inherit; }
+.game img { width: 96px; height: 96px; border-radius: 22px; border: 4px solid var(--navy); flex: none; }
+.game h2 { margin: 0; }
+.game p { margin: 4px 0 0; }
+.banner { width: 100%; border-radius: 16px; border: 4px solid var(--navy); display: block; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.btn { display: inline-block; padding: 10px 18px; border-radius: 14px; border: 3px solid var(--navy); background: var(--yellow); color: var(--navy);
+  text-decoration: none; font-weight: 700; box-shadow: 0 4px 0 var(--navy); }
+.btn.alt { background: #fff; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+footer { margin-top: 30px; text-align: center; color: #fff; font-size: 14px; font-weight: 600; }
+footer a { color: #fff; }
