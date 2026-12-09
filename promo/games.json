@@ -1,0 +1,23 @@
+{
+ "updated": "2026-12-09",
+ "games": [
+  {
+   "id": "pegaway",
+   "name": "Pegaway",
+   "iconUrl": "https://tailwisesolutions.github.io/assets/pegaway-icon.png",
+   "androidPackage": "com.tailwisesolutions.pegaway",
+   "weight": 1,
+   "line": {
+    "en": "Sort the laundry, decorate a seaside street",
+    "es": "Ordena la ropa, decora una calle junto al mar",
+    "pt": "Organize as roupas, decore uma rua à beira-mar",
+    "de": "Wäsche sortieren, eine Straße am Meer schmücken",
+    "fr": "Trie le linge, décore une rue en bord de mer",
+    "it": "Ordina il bucato, decora una via sul mare",
+    "ja": "洗濯物を仕分けて、海辺の通りを飾ろう",
+    "ko": "빨래를 정리하고 바닷가 거리를 꾸며요",
+    "tr": "Çamaşırları sırala, sahil sokağını süsle"
+   }
+  }
+ ]
+}
