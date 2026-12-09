@@ -3,49 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tailwise Solutions</title>
-<meta name="description" content="Apps and games by Tailwise Solutions: Ringside Rise, Trivia Depth, Posyplot and Snoutly.">
-<link rel="icon" href="assets/ringside-rise-icon.png">
+<title>Tailwise Solutions – clever little games, made with care</title>
+<meta name="description" content="Tailwise Solutions is a small independent studio in Türkiye making relaxed, colorful games and apps: Ringside Rise, Trivia Depth, Posyplot and Snoutly.">
+<meta name="theme-color" content="#FFF4E2">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://tailwisesolutions.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tailwise Solutions">
+<meta property="og:title" content="Tailwise Solutions – clever little games, made with care">
+<meta property="og:description" content="A small independent studio in Türkiye making relaxed, colorful games and apps.">
+<meta property="og:url" content="https://tailwisesolutions.github.io/">
+<meta property="og:image" content="https://tailwisesolutions.github.io/assets/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Tailwise fox and the words: clever little games, made with care.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fredoka.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div class="wrap">
-<header class="top"><a href="">Tailwise Solutions</a></header>
-<section class="hero"><h1>Tailwise Solutions</h1><p>We make relaxed, colorful mobile games and apps.</p></section>
-<div class="card">
-  <a class="game" href="ringside-rise/">
-    <img src="assets/ringside-rise-icon.png" alt="Ringside Rise app icon">
-    <div><h2>Ringside Rise</h2><p>A boxing career game. Train, fight and climb from unranked nobody to world champion.</p></div>
-  </a>
-  <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tailwisesolutions.ringsiderise">Google Play</a><a class="btn alt" href="ringside-rise/">More info</a></div>
+<div class="wrap wide">
+<header class="top">
+  <a class="logo" href="./"><img src="assets/brand/tailwise-horizontal-light.svg" alt="Tailwise Solutions" width="303" height="79"></a>
+  <nav aria-label="Main"><a href="#games">Games</a><a href="#hello">Contact</a></nav>
+</header>
+
+<main>
+<section class="intro" aria-labelledby="intro-title">
+  <div class="text">
+    <h1 id="intro-title">Clever little games, <em>made with care.</em></h1>
+    <p>We’re a small independent studio in Türkiye. We make relaxed, colorful games and apps for your phone: easy to pick up, hard to put down.</p>
+    <div class="btns"><a class="btn" href="#games">See our games</a><a class="btn alt" href="#hello">Say hello</a></div>
+  </div>
+  <img class="scene" src="assets/brand/hello-scene.svg" alt="" width="430" height="320">
+</section>
+
+<div class="section-title" id="games"><h2>Our games &amp; apps</h2></div>
+<ul class="grid">
+  <li style="--tint:#CDEBF8">
+    <a class="tile" href="ringside-rise/">
+      <img src="assets/ringside-rise-icon.png" alt="" width="88" height="88">
+      <div><h3>Ringside Rise</h3><span class="kind">Boxing career game</span></div>
+    </a>
+    <div class="body">
+      <p>Train, fight and climb from unranked nobody to world champion.</p>
+      <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tailwisesolutions.ringsiderise">Google Play</a><a class="btn alt" href="ringside-rise/">More info</a></div>
+    </div>
+  </li>
+  <li style="--tint:#DCD8EE">
+    <a class="tile" href="https://play.google.com/store/apps/details?id=com.tailwisesolutions.triviadepth">
+      <img src="assets/trivia-depth-icon.png" alt="" width="88" height="88">
+      <div><h3>Trivia Depth</h3><span class="kind">Party trivia</span></div>
+    </a>
+    <div class="body">
+      <p>The party trivia game where the rarest answer wins. Think of what few people would say.</p>
+      <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tailwisesolutions.triviadepth">Google Play</a></div>
+    </div>
+  </li>
+  <li style="--tint:#D7EDC9">
+    <a class="tile" href="posyplot/">
+      <img src="assets/posyplot-icon.png" alt="" width="88" height="88">
+      <div><h3>Posyplot</h3><span class="kind">Garden logic puzzle</span></div>
+    </a>
+    <div class="body">
+      <p>A calm garden logic puzzle. Plant one flower in every row, column and bed, with no two flowers touching.</p>
+      <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tailwisesolutions.posyplot">Google Play</a><a class="btn alt" href="posyplot/">More info</a></div>
+    </div>
+  </li>
+  <li style="--tint:#FBE0C9">
+    <a class="tile" href="https://apps.apple.com/app/id6742343477">
+      <img src="assets/snoutly-icon.png" alt="" width="88" height="88">
+      <div><h3>Snoutly</h3><span class="kind">Pet health app</span></div>
+    </a>
+    <div class="body">
+      <p>Your pet’s AI health companion. Track vaccinations, vet visits and medications in one place.</p>
+      <div class="btns"><a class="btn" href="https://apps.apple.com/app/id6742343477">App Store</a></div>
+    </div>
+  </li>
+</ul>
+
+<section class="hello card" id="hello" aria-labelledby="hello-title">
+  <img src="assets/brand/tailwise-symbol.svg" alt="" width="96" height="96">
+  <div>
+    <h2 id="hello-title">Say hello</h2>
+    <p>Questions, feedback or business: <a href="mailto:ege.yildirim@tailwisesolutions.com">ege.yildirim@tailwisesolutions.com</a></p>
+  </div>
+</section>
+</main>
 </div>
-<div class="card">
-  <a class="game" href="https://play.google.com/store/apps/details?id=com.tailwisesolutions.triviadepth">
-    <img src="assets/trivia-depth-icon.png" alt="Trivia Depth app icon">
-    <div><h2>Trivia Depth</h2><p>The party trivia game where the rarest answer wins. Think of what few people would say.</p></div>
-  </a>
-  <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tailwisesolutions.triviadepth">Google Play</a></div>
-</div>
-<div class="card">
-  <a class="game" href="posyplot/">
-    <img src="assets/posyplot-icon.png" alt="Posyplot app icon">
-    <div><h2>Posyplot</h2><p>A calm garden logic puzzle. Plant one flower in every row, column and bed, with no two flowers touching.</p></div>
-  </a>
-  <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.tailwisesolutions.posyplot">Google Play</a><a class="btn alt" href="posyplot/">More info</a></div>
-</div>
-<div class="card">
-  <a class="game" href="https://apps.apple.com/app/id6742343477">
-    <img src="assets/snoutly-icon.png" alt="Snoutly app icon">
-    <div><h2>Snoutly</h2><p>Your pet’s AI health companion. Track vaccinations, vet visits and medications in one place.</p></div>
-  </a>
-  <div class="btns"><a class="btn" href="https://apps.apple.com/app/id6742343477">App Store</a></div>
-</div>
-<div class="card">
-  <h2>Contact</h2>
-  <p>Questions, feedback or business: <a href="mailto:ege.yildirim@tailwisesolutions.com">ege.yildirim@tailwisesolutions.com</a></p>
-</div>
-<footer>&copy; 2026 Tailwise Solutions &middot; <a href="mailto:ege.yildirim@tailwisesolutions.com">ege.yildirim@tailwisesolutions.com</a></footer>
-</div>
+
+<footer class="site">
+  <div class="in">
+    <img src="assets/brand/tailwise-horizontal-dark.svg" alt="Tailwise Solutions" width="303" height="79">
+    <p>&copy; 2026 Tailwise Solutions &middot; <a href="mailto:ege.yildirim@tailwisesolutions.com">ege.yildirim@tailwisesolutions.com</a> &middot; <a href="brand/">Brand</a></p>
+  </div>
+</footer>
 </body>
 </html>
