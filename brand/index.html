@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailwise Brand Guide</title>
+<meta name="description" content="The Tailwise Solutions brand: logo, colours, type, spacing and usage rules.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icons/favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: 'Fredoka'; src: url(fonts/fredoka.woff2) format('woff2'); font-weight: 300 700; font-display: swap; }
+:root { --ink:#2B2545; --ink-2:#5E5878; --fox:#F2793D; --ember:#D35A22; --rust:#B0441A; --cream:#FFF4E2; --sand:#FCEBD0; --paper:#FFFBF4; --sun:#FFC845; --leaf:#5DAA4A; --sky:#6CC3E8; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Fredoka', ui-rounded, system-ui, sans-serif; font-size: 17px; line-height: 1.6; color: var(--ink); background: var(--cream); }
+a { color: var(--rust); font-weight: 600; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+h1, h2, h3 { font-weight: 650; line-height: 1.15; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+header img { height: 60px; }
+nav { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 15px; }
+nav a { color: var(--ink); text-decoration: none; }
+nav a:hover { color: var(--rust); text-decoration: underline; }
+.hero { margin-top: 32px; background: var(--sand); border: 3px solid var(--ink); border-radius: 32px; box-shadow: 0 5px 0 var(--ink); padding: 40px 32px; }
+.hero h1 { font-size: clamp(36px, 6vw, 56px); margin: 0; }
+.hero p { font-size: 20px; margin: 12px 0 0; max-width: 36em; }
+.words { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; padding: 0; list-style: none; }
+.words li { background: var(--paper); border: 3px solid var(--ink); border-radius: 999px; padding: 4px 18px; font-weight: 650; font-size: 20px; }
+section { margin-top: 64px; }
+section > h2 { font-size: 34px; margin: 0 0 8px; }
+section > p.lead { margin: 0 0 20px; max-width: 46em; color: var(--ink-2); }
+.grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.tile { background: var(--paper); border: 3px solid var(--ink); border-radius: 24px; box-shadow: 0 5px 0 var(--ink); overflow: hidden; display: flex; flex-direction: column; }
+.tile .art { display: grid; place-items: center; padding: 28px; min-height: 200px; }
+.tile .art img { max-width: 100%; max-height: 150px; }
+.tile .art.dark { background: var(--ink); }
+.tile .cap { padding: 12px 18px; border-top: 3px solid var(--ink); font-size: 15px; }
+.tile .cap b { display: block; font-size: 17px; }
+.wide2 { grid-column: span 2; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.card { background: var(--paper); border: 3px solid var(--ink); border-radius: 24px; box-shadow: 0 5px 0 var(--ink); padding: 24px; }
+.card h3 { margin: 0 0 8px; font-size: 22px; }
+.card ul { margin: 0; padding-left: 20px; }
+.swatches { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.sw { border: 3px solid var(--ink); border-radius: 20px; overflow: hidden; background: var(--paper); }
+.sw i { display: block; height: 84px; border-bottom: 3px solid var(--ink); }
+.sw div { padding: 8px 12px; font-size: 14px; }
+.sw b { display: block; font-size: 16px; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: .9em; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 2px solid var(--sand); vertical-align: middle; }
+th { font-weight: 650; }
+.pair { display: inline-block; padding: 3px 12px; border-radius: 10px; border: 2px solid var(--ink); font-weight: 600; }
+.ok { color: #2F6B2A; font-weight: 650; } .bad { color: var(--rust); font-weight: 650; }
+.scale p { margin: 0 0 6px; line-height: 1.2; }
+.scale small { color: var(--ink-2); font-size: 14px; margin-left: 8px; font-weight: 400; }
+.space { display: flex; align-items: flex-end; gap: 14px; flex-wrap: wrap; }
+.space div { text-align: center; font-size: 13px; color: var(--ink-2); }
+.space i { display: block; background: var(--fox); border: 2px solid var(--ink); margin: 0 auto 4px; }
+.radii { display: flex; gap: 16px; flex-wrap: wrap; }
+.radii div { width: 96px; height: 72px; background: var(--sun); border: 3px solid var(--ink); display: grid; place-items: center; font-size: 14px; font-weight: 600; }
+.clear { position: relative; display: inline-block; padding: 34px; background: repeating-linear-gradient(45deg, #FBE0C9 0 8px, var(--paper) 8px 16px); border: 2px dashed var(--rust); border-radius: 8px; }
+.clear img { display: block; height: 100px; background: var(--paper); outline: 2px dashed var(--rust); }
+.clear span { position: absolute; font-size: 12px; font-weight: 650; color: var(--rust); }
+.mins { display: flex; align-items: flex-end; gap: 28px; flex-wrap: wrap; }
+.mins div { font-size: 13px; color: var(--ink-2); text-align: center; }
+.mis .art { position: relative; }
+.mis .art::after { content: "✕"; position: absolute; top: 8px; right: 12px; width: 32px; height: 32px; border-radius: 50%; background: var(--rust); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 18px; }
+.btn { display: inline-block; padding: 10px 20px; border-radius: 16px; border: 3px solid var(--ink); background: var(--sun); color: var(--ink); text-decoration: none; font-weight: 650; box-shadow: 0 4px 0 var(--ink); }
+.btn.alt { background: #fff; }
+.chip { display: inline-block; font-size: 14px; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: var(--paper); border: 2px solid var(--ink); }
+.icons { display: flex; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+.icons figure { margin: 0; text-align: center; font-size: 13px; color: var(--ink-2); }
+.icons img { display: block; margin: 0 auto 6px; }
+footer { margin-top: 64px; font-size: 15px; color: var(--ink-2); text-align: center; }
+@media (max-width: 720px) {
+  .cols { grid-template-columns: 1fr; }
+  .wide2 { grid-column: auto; }
+  .hero { padding: 28px 20px; }
+  header img { height: 50px; }
+  table { font-size: 14px; }
+  .tablewrap { overflow-x: auto; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://tailwisesolutions.github.io/"><img src="logo/tailwise-horizontal-light.svg" alt="Tailwise Solutions" width="230" height="60"></a>
+  <nav aria-label="Sections"><a href="#logo">Logo</a><a href="#colour">Colour</a><a href="#type">Type</a><a href="#space">Spacing</a><a href="#icons">Icons</a><a href="#misuse">Misuse</a><a href="#why">Why the fox</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1>Brand guide</h1>
+  <p>How Tailwise Solutions looks and sounds. <i>Clever little games, made with care.</i></p>
+  <ul class="words" aria-label="The vibe"><li>Cosy</li><li>Clever</li><li>Playful</li><li>Handmade</li></ul>
+</div>
+
+<section>
+  <div class="cols">
+    <div class="card"><h3>Who it's for</h3><p style="margin:0">Players aged 13+ who come from a store page and want the game, privacy and support links fast, and partners and stores (app review, ad networks, press) who need a tidy company page with clear contact details. It should feel like real people made the games.</p></div>
+    <div class="card"><h3>Sounds like</h3><p style="margin:0">A friendly person, not a company. Short, plain sentences: “Say hello”, “This page wandered off”, “See our games”. No buzzwords, no promises the games don't keep.</p></div>
+  </div>
+</section>
+
+<section id="logo">
+  <h2>Logo</h2>
+  <p class="lead">A contented fox with its cream-tipped tail curled behind it, and “tailwise” hand-drawn in round monoline letters. The <b>l</b> flicks up at its foot like a tail. Use the SVG files. Never retype the wordmark.</p>
+  <div class="grid">
+    <div class="tile wide2"><div class="art"><img src="logo/tailwise-horizontal-light.svg" alt="Horizontal logo, light"></div><div class="cap"><b>Horizontal · light</b><a href="logo/tailwise-horizontal-light.svg">SVG</a> · the default</div></div>
+    <div class="tile"><div class="art"><img src="logo/tailwise-stacked-light.svg" alt="Stacked logo, light"></div><div class="cap"><b>Stacked · light</b><a href="logo/tailwise-stacked-light.svg">SVG</a></div></div>
+    <div class="tile wide2"><div class="art dark"><img src="logo/tailwise-horizontal-dark.svg" alt="Horizontal logo, dark"></div><div class="cap"><b>Horizontal · dark</b><a href="logo/tailwise-horizontal-dark.svg">SVG</a> · on Ink</div></div>
+    <div class="tile"><div class="art dark"><img src="logo/tailwise-stacked-dark.svg" alt="Stacked logo, dark"></div><div class="cap"><b>Stacked · dark</b><a href="logo/tailwise-stacked-dark.svg">SVG</a></div></div>
+    <div class="tile"><div class="art"><img src="logo/tailwise-symbol-light.svg" alt="Fox symbol"></div><div class="cap"><b>Symbol</b><a href="logo/tailwise-symbol-light.svg">light</a> · <a href="logo/tailwise-symbol-dark.svg">dark</a> · <a href="logo/tailwise-symbol-small.svg">small (&lt;24 px)</a></div></div>
+    <div class="tile"><div class="art"><img src="logo/tailwise-wordmark-light.svg" alt="Wordmark"></div><div class="cap"><b>Wordmark</b><a href="logo/tailwise-wordmark-light.svg">light</a> · <a href="logo/tailwise-wordmark-dark.svg">dark</a></div></div>
+    <div class="tile"><div class="art dark"><img src="logo/tailwise-symbol-dark.svg" alt="Fox symbol on ink"></div><div class="cap"><b>Symbol · dark</b>The outline melts into Ink. That's fine.</div></div>
+  </div>
+
+  <div class="cols" style="margin-top:24px">
+    <div class="card">
+      <h3>Clear space</h3>
+      <p>Keep at least <b>x</b> free on every side, where <b>x</b> is the height of the wordmark's “a” (about a third of the fox's height). For the symbol alone, a quarter of its width.</p>
+      <div class="clear"><span style="top:8px;left:50%;transform:translateX(-50%)">x</span><span style="bottom:8px;left:50%;transform:translateX(-50%)">x</span><span style="left:12px;top:50%;transform:translateY(-50%)">x</span><span style="right:12px;top:50%;transform:translateY(-50%)">x</span><img src="logo/tailwise-horizontal-light.svg" alt="Logo with its clear space marked"></div>
+    </div>
+    <div class="card">
+      <h3>Minimum size</h3>
+      <p>Horizontal 160 px wide (30 mm in print), so “solutions” stays readable. Stacked 96 px. Symbol 24 px; from 16 to 23 px use the tail-less face.</p>
+      <div class="mins">
+        <div><img src="logo/tailwise-horizontal-light.svg" alt="" style="width:160px"><br>160 px</div>
+        <div><img src="logo/tailwise-stacked-light.svg" alt="" style="width:96px"><br>96 px</div>
+        <div><img src="logo/tailwise-symbol-light.svg" alt="" style="width:24px"><br>24 px</div>
+        <div><img src="logo/tailwise-symbol-small.svg" alt="" style="width:16px"><br>16 px</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="colour">
+  <h2>Colour</h2>
+  <p class="lead">Warm and sunny: cream pages, ink outlines and text, a fox-orange character and sun-yellow buttons. Leaf and Sky come from the games' gardens and seasides.</p>
+  <div class="swatches">
+    <div class="sw"><i style="background:#2B2545"></i><div><b>Ink</b><code>#2B2545</code><br>text, outlines</div></div>
+    <div class="sw"><i style="background:#5E5878"></i><div><b>Ink soft</b><code>#5E5878</code><br>secondary text</div></div>
+    <div class="sw"><i style="background:#F2793D"></i><div><b>Fox</b><code>#F2793D</code><br>the fox, highlights</div></div>
+    <div class="sw"><i style="background:#D35A22"></i><div><b>Ember</b><code>#D35A22</code><br>fox shading</div></div>
+    <div class="sw"><i style="background:#B0441A"></i><div><b>Rust</b><code>#B0441A</code><br>links, accent text</div></div>
+    <div class="sw"><i style="background:#FFC845"></i><div><b>Sun</b><code>#FFC845</code><br>buttons, icon tile</div></div>
+    <div class="sw"><i style="background:#FFF4E2"></i><div><b>Cream</b><code>#FFF4E2</code><br>page background</div></div>
+    <div class="sw"><i style="background:#FCEBD0"></i><div><b>Sand</b><code>#FCEBD0</code><br>panels</div></div>
+    <div class="sw"><i style="background:#FFFBF4"></i><div><b>Paper</b><code>#FFFBF4</code><br>cards</div></div>
+    <div class="sw"><i style="background:#5DAA4A"></i><div><b>Leaf</b><code>#5DAA4A</code><br>garden art</div></div>
+    <div class="sw"><i style="background:#6CC3E8"></i><div><b>Sky</b><code>#6CC3E8</code><br>focus, sea art</div></div>
+  </div>
+  <div class="card" style="margin-top:24px">
+    <h3>Contrast-checked pairs (WCAG 2.1)</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Sample</th><th>Text on background</th><th>Ratio</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pair" style="color:#2B2545;background:#FFF4E2">Aa</span></td><td>Ink on Cream</td><td>13.3</td><td class="ok">AAA</td></tr>
+        <tr><td><span class="pair" style="color:#2B2545;background:#FFFBF4">Aa</span></td><td>Ink on Paper</td><td>14.0</td><td class="ok">AAA</td></tr>
+        <tr><td><span class="pair" style="color:#2B2545;background:#FCEBD0">Aa</span></td><td>Ink on Sand</td><td>12.3</td><td class="ok">AAA</td></tr>
+        <tr><td><span class="pair" style="color:#2B2545;background:#FFC845">Aa</span></td><td>Ink on Sun (buttons)</td><td>9.4</td><td class="ok">AAA</td></tr>
+        <tr><td><span class="pair" style="color:#2B2545;background:#6CC3E8">Aa</span></td><td>Ink on Sky</td><td>7.3</td><td class="ok">AAA</td></tr>
+        <tr><td><span class="pair" style="color:#2B2545;background:#F2793D">Aa</span></td><td>Ink on Fox</td><td>5.2</td><td class="ok">AA</td></tr>
+        <tr><td><span class="pair" style="color:#2B2545;background:#5DAA4A">Aa</span></td><td>Ink on Leaf</td><td>5.0</td><td class="ok">AA</td></tr>
+        <tr><td><span class="pair" style="color:#FFF4E2;background:#2B2545">Aa</span></td><td>Cream on Ink</td><td>13.3</td><td class="ok">AAA</td></tr>
+        <tr><td><span class="pair" style="color:#FFC845;background:#2B2545">Aa</span></td><td>Sun on Ink</td><td>9.4</td><td class="ok">AAA</td></tr>
+        <tr><td><span class="pair" style="color:#B0441A;background:#FFF4E2">Aa</span></td><td>Rust on Cream (links)</td><td>5.2</td><td class="ok">AA</td></tr>
+        <tr><td><span class="pair" style="color:#B0441A;background:#FCEBD0">Aa</span></td><td>Rust on Sand</td><td>4.9</td><td class="ok">AA</td></tr>
+        <tr><td><span class="pair" style="color:#5E5878;background:#FFF4E2">Aa</span></td><td>Ink soft on Cream</td><td>6.1</td><td class="ok">AA</td></tr>
+        <tr><td><span class="pair" style="color:#FFFFFF;background:#B0441A">Aa</span></td><td>White on Rust</td><td>5.7</td><td class="ok">AA</td></tr>
+        <tr><td><span class="pair" style="color:#FFFFFF;background:#F2793D">Aa</span></td><td>White on Fox</td><td>2.8</td><td class="bad">Fails: don't</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="type">
+  <h2>Type</h2>
+  <p class="lead"><b>Fredoka</b> (SIL Open Font License), self-hosted, for everything. It is round like the wordmark. Fallback: <code>ui-rounded, system-ui, sans-serif</code>.</p>
+  <div class="card scale">
+    <p style="font-size:60px;font-weight:650">Clever little games<small>Display 60 / 650</small></p>
+    <p style="font-size:34px;font-weight:650">Our games &amp; apps<small>H1–H2 34 / 650</small></p>
+    <p style="font-size:24px;font-weight:650">Garden logic puzzle<small>H3 24 / 650</small></p>
+    <p style="font-size:18px;line-height:1.6">Plant one flower in every row, column and bed, with no two flowers touching.<small>Body 18 / 400 / 1.6</small></p>
+    <p style="font-size:15px;font-weight:500;color:#5E5878">© 2026 Tailwise Solutions · Gizlilik politikası<small>Small 15 / 500</small></p>
+    <p><span class="chip">Party trivia</span><small>Label 14 / 600</small></p>
+  </div>
+</section>
+
+<section id="space">
+  <h2>Spacing, corners and lines</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Spacing (4 px base)</h3>
+      <div class="space">
+        <div><i style="width:4px;height:4px"></i>4</div><div><i style="width:8px;height:8px"></i>8</div><div><i style="width:12px;height:12px"></i>12</div><div><i style="width:16px;height:16px"></i>16</div><div><i style="width:24px;height:24px"></i>24</div><div><i style="width:32px;height:32px"></i>32</div><div><i style="width:48px;height:48px"></i>48</div><div><i style="width:64px;height:64px"></i>64</div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Corners</h3>
+      <div class="radii"><div style="border-radius:10px">10 chip</div><div style="border-radius:16px">16 button</div><div style="border-radius:24px">24 card</div><div style="border-radius:32px">32 panel</div></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h3>Lines and the sticker shadow</h3>
+    <p>Every card and button gets a 3 px Ink outline and a hard <code>0 5px 0</code> Ink shadow with no blur, like a sticker. It matches the logo's outline.</p>
+    <a class="btn" href="#space">Primary button</a> <a class="btn alt" href="#space">Second button</a>
+  </div>
+</section>
+
+<section id="icons">
+  <h2>App icon, favicons and social</h2>
+  <div class="card">
+    <div class="icons">
+      <figure><img src="icons/icon-rounded-512.png" alt="App icon" width="160" height="160">App icon (<a href="icons/icon-1024.png">1024</a>)</figure>
+      <figure><img src="icons/apple-touch-icon.png" alt="" width="90" height="90">apple-touch 180</figure>
+      <figure><img src="icons/favicon.svg" alt="" width="48" height="48">favicon.svg</figure>
+      <figure><img src="icons/favicon-32.png" alt="" width="32" height="32">32</figure>
+      <figure><img src="icons/favicon-16.png" alt="" width="16" height="16">16</figure>
+    </div>
+    <p>Sizes in <code>brand/icons/</code>: 1024, 512, 192, 180, 167, 152, 120, 96, 64, <a href="icons/favicon.ico">favicon.ico</a> (16/32/48).</p>
+    <p><img src="social/og-image.png" alt="Social preview image: the Tailwise fox and 'Clever little games, made with care.'" style="width:100%;max-width:600px;border:3px solid var(--ink);border-radius:16px;display:block"></p>
+    <p style="margin:0">Social preview, 1200×630: <a href="social/og-image.png">og-image.png</a></p>
+  </div>
+</section>
+
+<section id="misuse">
+  <h2>Please don't</h2>
+  <p class="lead">The fox only works when it looks like itself.</p>
+  <div class="grid mis">
+    <div class="tile"><div class="art"><img src="logo/tailwise-horizontal-light.svg" alt="" style="transform:scaleX(1.5);max-width:66%"></div><div class="cap"><b>Stretch or squash it</b>Scale both ways together.</div></div>
+    <div class="tile"><div class="art"><img src="logo/tailwise-horizontal-light.svg" alt="" style="filter:hue-rotate(170deg)"></div><div class="cap"><b>Recolour the fox</b>It's always fox orange.</div></div>
+    <div class="tile"><div class="art"><img src="logo/tailwise-horizontal-light.svg" alt="" style="transform:rotate(-14deg)"></div><div class="cap"><b>Rotate it</b>Keep it level.</div></div>
+    <div class="tile"><div class="art" style="background:var(--fox)"><img src="logo/tailwise-horizontal-light.svg" alt=""></div><div class="cap"><b>Put it on orange or busy art</b>Use Cream, Paper, Sand or Ink.</div></div>
+    <div class="tile"><div class="art"><img src="logo/tailwise-horizontal-light.svg" alt="" style="filter:drop-shadow(6px 8px 6px rgba(0,0,0,.55)) blur(.4px)"></div><div class="cap"><b>Add effects</b>No soft shadows, glows or bevels.</div></div>
+    <div class="tile"><div class="art"><span style="font:700 52px Georgia,serif;color:var(--ink)">Tailwise</span></div><div class="cap"><b>Retype the wordmark</b>Use the drawn SVG, never a font.</div></div>
+    <div class="tile"><div class="art dark"><img src="logo/tailwise-horizontal-light.svg" alt=""></div><div class="cap"><b>Use the light logo on Ink</b>Use the dark version.</div></div>
+    <div class="tile"><div class="art"><img src="logo/tailwise-symbol-light.svg" alt="" style="width:14px"></div><div class="cap"><b>Go below the minimum size</b>Symbol 16 px at the very least.</div></div>
+  </div>
+</section>
+
+<section id="why">
+  <h2>Why the fox</h2>
+  <div class="cols">
+    <div class="card">
+      <p style="margin-top:0"><b>Tail + wise</b> suggests a friendly, clever creature, and the fox is the classic clever animal (red foxes live all over Türkiye). Its happy closed eyes give the calm, cosy mood of games like Posyplot. The chunky ink outline matches the outlined cartoon style of all our game icons. The tail puts the “tail” of Tailwise into the mark and makes it ours, not just any fox.</p>
+      <p style="margin-bottom:0">Three directions were sketched: the fox face (picked, with the tail added), a curled-up fox ring, and a “t” with a tail. The ring turns into an orange “C” when small; the t reads as a letter, not a character.</p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+      <div class="tile"><div class="art" style="min-height:140px"><img src="explorations/a3-fox-tail.svg" alt="Picked: fox face with tail" style="max-height:110px"></div><div class="cap"><b>A3 · picked</b></div></div>
+      <div class="tile"><div class="art" style="min-height:140px"><img src="explorations/a-fox-face.svg" alt="Direction A: fox face" style="max-height:110px"></div><div class="cap"><b>A · fox face</b></div></div>
+      <div class="tile"><div class="art" style="min-height:140px"><img src="explorations/b-curl.svg" alt="Direction B: curled fox" style="max-height:110px"></div><div class="cap"><b>B · curl</b></div></div>
+      <div class="tile"><div class="art" style="min-height:140px"><img src="explorations/c-tail-t.svg" alt="Direction C: t with a tail" style="max-height:110px"></div><div class="cap"><b>C · tail t</b></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Tailwise Solutions · Logo, icons and art drawn in code (own work) · Fredoka, SIL Open Font License 1.1 · <a href="https://tailwisesolutions.github.io/">tailwisesolutions.github.io</a></footer>
+</div>
+</body>
+</html>

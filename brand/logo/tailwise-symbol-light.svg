@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Tailwise Solutions"><title>Tailwise Solutions</title><defs><clipPath id="slight-tail"><path d="M236 426 C350 480 486 440 500 322 C506 272 494 220 470 192 Q458 178 458 198 C456 266 432 330 372 358 C330 378 292 384 256 390 Z"/></clipPath></defs>
+  <g transform="translate(-32 -14)" stroke="#2B2545" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M236 426 C350 480 486 440 500 322 C506 272 494 220 470 192 Q458 178 458 198 C456 266 432 330 372 358 C330 378 292 384 256 390 Z" fill="#F2793D" stroke="none"/>
+    <path d="M400 120 H540 V270 C510 292 470 290 440 262 C420 244 410 200 400 120 Z" fill="#FFF4E2" stroke="none" clip-path="url(#slight-tail)"/>
+    <path d="M236 426 C350 480 486 440 500 322 C506 272 494 220 470 192 Q458 178 458 198 C456 266 432 330 372 358 C330 378 292 384 256 390 Z" fill="none"/>
+    <path d="M150 236 L120 84 Q118 70 131 76 L246 178 Z" fill="#F2793D"/>
+    <path d="M362 236 L392 84 Q394 70 381 76 L266 178 Z" fill="#F2793D"/>
+    <path d="M150 200 L134 110 L204 172 Z" fill="#D35A22" stroke="none"/>
+    <path d="M362 200 L378 110 L308 172 Z" fill="#D35A22" stroke="none"/>
+    <path d="M256 430 C206 430 146 392 110 340 L70 304 C92 226 162 170 256 170 C350 170 420 226 442 304 L402 340 C366 392 306 430 256 430 Z" fill="#F2793D"/>
+    <path d="M74 304 C140 300 210 322 256 368 C302 322 372 300 438 304 L402 340 C366 392 306 430 256 430 C206 430 146 392 110 340 Z" fill="#FFF4E2" stroke="none"/>
+    <path d="M256 430 C206 430 146 392 110 340 L70 304 C92 226 162 170 256 170 C350 170 420 226 442 304 L402 340 C366 392 306 430 256 430 Z" fill="none"/>
+    <path d="M168 292 Q192 264 216 292" fill="none"/>
+    <path d="M296 292 Q320 264 344 292" fill="none"/>
+    <path d="M236 356 L276 356 L256 380 Z" fill="#2B2545" stroke-width="14"/>
+  </g></svg>
