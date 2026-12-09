@@ -66,7 +66,7 @@ li { margin: 4px 0; }
 .intro h1 em { font-style: normal; color: var(--rust); }
 .intro p { font-size: 20px; margin: var(--s4) 0 0; max-width: 28em; }
 .intro .text { padding-bottom: var(--s7); }
-.intro .scene { align-self: end; display: block; width: 100%; height: auto; }
+.intro .scene { align-self: end; display: block; width: calc(100% + var(--s6)); max-width: none; margin-right: calc(-1 * var(--s6)); height: auto; }
 
 /* home: games grid */
 .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s4); margin: var(--s8) 0 0; }
@@ -106,7 +106,7 @@ footer.site p { margin: 0; }
   body { font-size: 17px; }
   .intro { grid-template-columns: 1fr; padding: var(--s6) var(--s5) 0; gap: 0; }
   .intro .text { padding-bottom: var(--s4); }
-  .intro .scene { max-width: 360px; justify-self: center; }
+  .intro .scene { width: calc(100% + 2 * var(--s5)); max-width: none; margin: 0 calc(-1 * var(--s5)); justify-self: stretch; }
   .grid { grid-template-columns: 1fr; }
   .grid .tile img { width: 72px; height: 72px; border-radius: 18px; }
   .grid .tile h3 { font-size: 23px; }
