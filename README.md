@@ -15,4 +15,4 @@ Public pages for Tailwise Solutions games, served by GitHub Pages.
   Source of truth is `tailwise-studio/brand`; never edit them here by hand.
 - `assets/site.css` is shared by every page (home, 404 and each game's pages): check the game pages after changing it.
 
-Fonts: Fredoka, SIL Open Font License 1.1 (see `assets/LICENSE-fredoka.txt`). `assets/lilita-one.woff2` (OFL) is no longer used by the styles.
+Fonts: Fredoka, plus Baloo 2 for the Turkish letters ş ğ İ that Fredoka lacks (`assets/baloo2-tr.woff2`); both SIL Open Font License 1.1 (see `assets/LICENSE-*.txt`). `assets/lilita-one.woff2` (OFL) is no longer used by the styles.
