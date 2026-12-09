@@ -7,7 +7,7 @@ Public pages for Tailwise Solutions games, served by GitHub Pages.
 - `/ringside-rise/privacy/` privacy policy (linked from both app stores)
 - `/ringside-rise/support/` support (App Store support URL)
 - `/posyplot/` game page, privacy (EN/TR) and support
-- Home lists every live app (Ringside Rise, Trivia Depth, Posyplot, Snoutly) with store links; icons in `assets/<app>-icon.png` (256 px)
+- Home lists every live app (Ringside Rise, Trivia Depth, Posyplot, Pegaway) with store links; icons in `assets/<app>-icon.png` (256 px)
 - `/app-ads.txt` add once the AdMob account exists (one line from AdMob › Apps › app-ads.txt)
 
 - `/brand/` brand style guide (copied from `tailwise-studio/brand` by `node brand/build.mjs --site`)
