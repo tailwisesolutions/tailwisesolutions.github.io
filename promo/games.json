@@ -2,6 +2,24 @@
  "updated": "2026-12-10",
  "games": [
   {
+   "id": "posyplot",
+   "name": "Posyplot",
+   "iconUrl": "https://tailwisesolutions.github.io/assets/posyplot-icon.png",
+   "androidPackage": "com.tailwisesolutions.posyplot",
+   "weight": 1,
+   "line": {
+    "en": "One flower per row, column and bed, none touching. A calm, cozy logic garden.",
+    "es": "Una flor por fila, columna y cantero, sin que se toquen. Lógica relajante.",
+    "pt": "Uma flor por linha, coluna e canteiro, sem encostar. Quebra-cabeça relaxante.",
+    "de": "Eine Blume pro Reihe, Spalte und Beet – ohne Berührung. Entspannte Denkspiele.",
+    "fr": "Une fleur par ligne, colonne et parterre, sans contact. Un casse-tête zen.",
+    "it": "Un fiore per riga, colonna e aiuola, senza toccarsi. Un rompicapo rilassante.",
+    "ja": "どの行・列・花壇にも花をひとつ、触れ合わせずに。のんびり脳トレパズル。",
+    "ko": "가로줄, 세로줄, 화단마다 꽃 하나씩, 닿지 않게. 잔잔한 힐링 두뇌 퍼즐.",
+    "tr": "Her satıra, sütuna ve tarha bir çiçek; hiçbiri değmesin. Sakin bir mantık oyunu."
+   }
+  },
+  {
    "id": "pegaway",
    "name": "Pegaway",
    "iconUrl": "https://tailwisesolutions.github.io/assets/pegaway-icon.png",
