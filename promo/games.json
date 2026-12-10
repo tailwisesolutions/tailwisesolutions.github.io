@@ -5,6 +5,7 @@
    "id": "pegaway",
    "name": "Pegaway",
    "iconUrl": "https://tailwisesolutions.github.io/assets/pegaway-icon.png",
+   "iosAppStoreId": "6844910611",
    "androidPackage": "com.tailwisesolutions.pegaway",
    "weight": 1,
    "line": {
