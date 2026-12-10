@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "games": [
   {
    "id": "pegaway",
@@ -17,6 +17,24 @@
     "ja": "洗濯物を仕分けて、海辺の通りを飾ろう",
     "ko": "빨래를 정리하고 바닷가 거리를 꾸며요",
     "tr": "Çamaşırları sırala, sahil sokağını süsle"
+   }
+  },
+  {
+   "id": "wickbounce",
+   "name": "Wickbounce",
+   "iconUrl": "https://tailwisesolutions.github.io/assets/wickbounce-icon.png",
+   "androidPackage": "com.tailwisesolutions.wickbounce",
+   "weight": 1,
+   "line": {
+    "en": "Easy to finish, hard to perfect",
+    "es": "Fácil de terminar, difícil de perfeccionar",
+    "pt": "Fácil de terminar, difícil de dominar",
+    "de": "Leicht zu schaffen, schwer zu meistern",
+    "fr": "Facile à finir, difficile à maîtriser",
+    "it": "Facile da finire, difficile da padroneggiare",
+    "ja": "クリアは簡単、完璧は奥深い",
+    "ko": "클리어는 쉽게, 완벽은 깊게",
+    "tr": "Bitirmesi kolay, ustalaşması zor"
    }
   }
  ]
