@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "games": [
   {
    "id": "posyplot",
    "name": "Posyplot",
    "iconUrl": "https://tailwisesolutions.github.io/assets/posyplot-icon.png",
+   "iosAppStoreId": "6844773635",
    "androidPackage": "com.tailwisesolutions.posyplot",
    "weight": 1,
    "line": {
@@ -60,6 +61,7 @@
    "id": "wickbounce",
    "name": "Wickbounce",
    "iconUrl": "https://tailwisesolutions.github.io/assets/wickbounce-icon.png",
+   "iosAppStoreId": "6845259207",
    "androidPackage": "com.tailwisesolutions.wickbounce",
    "weight": 1,
    "line": {
