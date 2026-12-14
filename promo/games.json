@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "games": [
   {
    "id": "posyplot",
@@ -74,6 +74,24 @@
     "ja": "クリアは簡単、完璧は奥深い",
     "ko": "클리어는 쉽게, 완벽은 깊게",
     "tr": "Bitirmesi kolay, ustalaşması zor"
+   }
+  },
+  {
+   "id": "hourpour",
+   "name": "Hourpour",
+   "iconUrl": "https://tailwisesolutions.github.io/assets/hourpour-icon.png",
+   "androidPackage": "com.tailwisesolutions.hourpour",
+   "weight": 1,
+   "line": {
+    "en": "Fill an hourglass and it pours into the next",
+    "es": "Llena un reloj de arena y verás cómo llena el siguiente",
+    "pt": "Encha uma ampulheta e ela enche a próxima",
+    "de": "Volle Sanduhr? Sie dreht sich um und füllt die nächste",
+    "fr": "Un sablier plein se retourne et remplit le suivant",
+    "it": "Una clessidra piena si gira e riempie la prossima",
+    "ja": "満ちた砂時計が、次の砂時計を満たす",
+    "ko": "가득 찬 모래시계가 다음 모래시계를 채워요",
+    "tr": "Dolan her kum saati sıradakini doldurur"
    }
   }
  ]
