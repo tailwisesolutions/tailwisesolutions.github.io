@@ -93,6 +93,24 @@
     "ko": "가득 찬 모래시계가 다음 모래시계를 채워요",
     "tr": "Dolan her kum saati sıradakini doldurur"
    }
+  },
+  {
+   "id": "inkwhirl",
+   "name": "Inkwhirl",
+   "iconUrl": "https://tailwisesolutions.github.io/assets/inkwhirl-icon.png",
+   "androidPackage": "com.tailwisesolutions.inkwhirl",
+   "weight": 1,
+   "line": {
+    "en": "Every stroke of ink pulls its neighbors along",
+    "es": "Cada trazo de tinta arrastra a sus vecinos",
+    "pt": "Cada traço de tinta leva as cores vizinhas junto",
+    "de": "Jeder Strich Tinte zieht die Nachbarn mit",
+    "fr": "Chaque trait d’encre entraîne ses voisines",
+    "it": "Ogni tratto d’inchiostro trascina i vicini",
+    "ja": "インクを引けば、となりの色もついてくる",
+    "ko": "한 획을 그으면 옆 색도 함께 따라와요",
+    "tr": "Her çizgi yanındaki rengi de peşinden çeker"
+   }
   }
  ]
 }
