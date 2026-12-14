@@ -111,6 +111,24 @@
     "ko": "한 획을 그으면 옆 색도 함께 따라와요",
     "tr": "Her çizgi yanındaki rengi de peşinden çeker"
    }
+  },
+  {
+   "id": "bargelight",
+   "name": "Bargelight",
+   "iconUrl": "https://tailwisesolutions.github.io/assets/bargelight-icon.png",
+   "androidPackage": "com.tailwisesolutions.bargelight",
+   "weight": 1,
+   "line": {
+    "en": "Only the last barge in line can dock",
+    "es": "Solo la última barcaza puede soltarse",
+    "pt": "Só a última barcaça pode se soltar",
+    "de": "Nur der letzte Kahn kann festmachen",
+    "fr": "Seule la dernière barge peut se détacher",
+    "it": "Solo l’ultima chiatta può staccarsi",
+    "ja": "離れられるのは、いちばんうしろのはしけだけ",
+    "ko": "맨 뒤의 바지선만 떨어질 수 있어요",
+    "tr": "Katardan yalnızca en sondaki mavna ayrılır"
+   }
   }
  ]
 }
