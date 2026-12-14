@@ -129,6 +129,24 @@
     "ko": "맨 뒤의 바지선만 떨어질 수 있어요",
     "tr": "Katardan yalnızca en sondaki mavna ayrılır"
    }
+  },
+  {
+   "id": "crimpwing",
+   "name": "Crimpwing",
+   "iconUrl": "https://tailwisesolutions.github.io/assets/crimpwing-icon.png",
+   "androidPackage": "com.tailwisesolutions.crimpwing",
+   "weight": 1,
+   "line": {
+    "en": "One fold, and every matching pair takes off",
+    "es": "Un pliegue y todas las parejas salen volando",
+    "pt": "Uma dobra e todos os pares saem voando",
+    "de": "Eine Falte, und alle Paare fliegen los",
+    "fr": "Un seul pli, et toutes les paires s’envolent",
+    "it": "Una piega e tutte le coppie prendono il volo",
+    "ja": "ひと折りで、そろったペアがいっせいに飛び立つ",
+    "ko": "한 번 접으면 만난 짝이 모두 날아올라요",
+    "tr": "Tek kat, bütün çiftler kelebek olup uçar"
+   }
   }
  ]
 }
