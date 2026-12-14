@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tailwisesolutions.github.io/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://tailwisesolutions.github.io/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://tailwisesolutions.github.io/posyplot/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://tailwisesolutions.github.io/posyplot/privacy/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://tailwisesolutions.github.io/posyplot/privacy/tr/</loc><lastmod>2026-12-09</lastmod></url>
@@ -21,4 +21,8 @@
   <url><loc>https://tailwisesolutions.github.io/hourpour/privacy/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://tailwisesolutions.github.io/hourpour/privacy/tr/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://tailwisesolutions.github.io/hourpour/support/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://tailwisesolutions.github.io/inkwhirl/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://tailwisesolutions.github.io/inkwhirl/privacy/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://tailwisesolutions.github.io/inkwhirl/privacy/tr/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://tailwisesolutions.github.io/inkwhirl/support/</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
